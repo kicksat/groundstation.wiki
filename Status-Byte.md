@@ -6,9 +6,9 @@ When KickSat is orbiting over Earth, it will be chirping periodically. In these 
 ## **States**
 
 - **0x01**: Standby Mode
-- **0x03**: Downlinking
-- **0x07**: Arming Mode
-- **0x0F**: Deploying Sprites
+- **0x03**: Arming Mode
+- **0x07**: Deploying Sprites
+- **0x0F**: 
 - **0x1F**: 
 - **0x3F**: 
 
