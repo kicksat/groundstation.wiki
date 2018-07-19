@@ -15,9 +15,9 @@ When KickSat is orbiting over Earth, it will be chirping periodically. In these 
 ## **Flags**
 
 - **0x40**: Low Battery
-- **0x80**:
+- **0x80**: Critical Error
 
 ## Status Byte
-The status byte will consist of one state combined with zero or more flags using the AND operator.
+The status byte will consist of one state combined with zero or more flags using the OR operator.
 
-Status Byte = State & Flags
+Status Byte = State | Flags
