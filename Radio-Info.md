@@ -1,5 +1,15 @@
 **If you have questions, please ask them on the [KickSat-gs Google Group](https://groups.google.com/forum/#!forum/kicksat-gs)**
 
+### KickSat-2 Sprites:
+
+* **Frequency:** 437.240 MHz
+* **Power:** 10 mW
+* **Modulation:** MSK
+* **Encoding:** Data bits are encoded as 511 bit PRN codes (Gold Codes)
+* **Chip Rate:** 64 khz (this is the rate at which PRN bits are transmitted)
+* **Bit Rate:** 125 bps (this is the rate at which data bits are transmitted and is equal to Chip Rate / PRN Length)
+* **Packet Format:** Custom
+
 ### Max Valier Sprites:
 
 * **Frequency:** 437.325 MHz
